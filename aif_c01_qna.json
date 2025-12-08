@@ -9,7 +9,7 @@
       },
       {
         "label": "B",
-        "text": "Partial dependence plots (PDPs) Most Voted"
+        "text": "Partial dependence plots (PDPs)"
       },
       {
         "label": "C",
@@ -40,7 +40,7 @@
       },
       {
         "label": "C",
-        "text": "Develop a summarization chatbot. Most Voted"
+        "text": "Develop a summarization chatbot."
       },
       {
         "label": "D",
@@ -59,7 +59,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Decision trees Most Voted"
+        "text": "Decision trees"
       },
       {
         "label": "B",
@@ -90,7 +90,7 @@
       },
       {
         "label": "B",
-        "text": "Accuracy Most Voted"
+        "text": "Accuracy"
       },
       {
         "label": "C",
@@ -113,7 +113,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Adjust the prompt. Most Voted"
+        "text": "Adjust the prompt."
       },
       {
         "label": "B",
@@ -148,7 +148,7 @@
       },
       {
         "label": "C",
-        "text": "Asynchronous inference Most Voted"
+        "text": "Asynchronous inference"
       },
       {
         "label": "D",
@@ -171,7 +171,7 @@
       },
       {
         "label": "B",
-        "text": "Use transfer learning. Most Voted"
+        "text": "Use transfer learning."
       },
       {
         "label": "C",
@@ -194,7 +194,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Human-in-the-loop validation by using Amazon SageMaker Ground Truth Plus Most Voted"
+        "text": "Human-in-the-loop validation by using Amazon SageMaker Ground Truth Plus"
       },
       {
         "label": "B",
@@ -221,7 +221,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Ensure that the role that Amazon Bedrock assumes has permission to decrypt data with the correct encryption key. Most Voted"
+        "text": "Ensure that the role that Amazon Bedrock assumes has permission to decrypt data with the correct encryption key."
       },
       {
         "label": "B",
@@ -248,7 +248,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Deploy optimized small language models (SLMs) on edge devices. Most Voted"
+        "text": "Deploy optimized small language models (SLMs) on edge devices."
       },
       {
         "label": "B",
@@ -275,7 +275,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Amazon SageMaker Feature Store Most Voted"
+        "text": "Amazon SageMaker Feature Store"
       },
       {
         "label": "B",
@@ -302,7 +302,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Create software snippets, reference tracking, and open source license tracking. Most Voted"
+        "text": "Create software snippets, reference tracking, and open source license tracking."
       },
       {
         "label": "B",
@@ -329,7 +329,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "AWS PrivateLink Most Voted"
+        "text": "AWS PrivateLink"
       },
       {
         "label": "B",
@@ -364,7 +364,7 @@
       },
       {
         "label": "C",
-        "text": "Use code that will calculate probability by using simple rules and computations. Most Voted"
+        "text": "Use code that will calculate probability by using simple rules and computations."
       },
       {
         "label": "D",
@@ -391,7 +391,7 @@
       },
       {
         "label": "C",
-        "text": "Average response time Most Voted"
+        "text": "Average response time"
       },
       {
         "label": "D",
@@ -414,7 +414,7 @@
       },
       {
         "label": "B",
-        "text": "Transcribe call recordings by using Amazon Transcribe. Most Voted"
+        "text": "Transcribe call recordings by using Amazon Transcribe."
       },
       {
         "label": "C",
@@ -441,7 +441,7 @@
       },
       {
         "label": "B",
-        "text": "Unsupervised learning Most Voted"
+        "text": "Unsupervised learning"
       },
       {
         "label": "C",
@@ -464,7 +464,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Multi-modal embedding model Most Voted"
+        "text": "Multi-modal embedding model"
       },
       {
         "label": "B",
@@ -491,7 +491,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Provide labeled data with the prompt field and the completion field. Most Voted"
+        "text": "Provide labeled data with the prompt field and the completion field."
       },
       {
         "label": "B",
@@ -526,7 +526,7 @@
       },
       {
         "label": "C",
-        "text": "Develop an anomaly detection system. Most Voted"
+        "text": "Develop an anomaly detection system."
       },
       {
         "label": "D",
@@ -553,7 +553,7 @@
       },
       {
         "label": "C",
-        "text": "Scalable index management and nearest neighbor search capability Most Voted"
+        "text": "Scalable index management and nearest neighbor search capability"
       },
       {
         "label": "D",
@@ -576,7 +576,7 @@
       },
       {
         "label": "B",
-        "text": "Creating photorealistic images from text descriptions for digital marketing Most Voted"
+        "text": "Creating photorealistic images from text descriptions for digital marketing"
       },
       {
         "label": "C",
@@ -603,7 +603,7 @@
       },
       {
         "label": "B",
-        "text": "Context window Most Voted"
+        "text": "Context window"
       },
       {
         "label": "C",
@@ -634,7 +634,7 @@
       },
       {
         "label": "C",
-        "text": "Experiment and refine the prompt until the FM produces the desired responses. Most Voted"
+        "text": "Experiment and refine the prompt until the FM produces the desired responses."
       },
       {
         "label": "D",
@@ -653,7 +653,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Provide examples of text passages with corresponding positive or negative labels in the prompt followed by the new text passage to be classified. Most Voted"
+        "text": "Provide examples of text passages with corresponding positive or negative labels in the prompt followed by the new text passage to be classified."
       },
       {
         "label": "B",
@@ -684,7 +684,7 @@
       },
       {
         "label": "B",
-        "text": "AWS CloudTrail Most Voted"
+        "text": "AWS CloudTrail"
       },
       {
         "label": "C",
@@ -707,7 +707,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Use Amazon SageMaker Serverless Inference to deploy the model. Most Voted"
+        "text": "Use Amazon SageMaker Serverless Inference to deploy the model."
       },
       {
         "label": "B",
@@ -738,7 +738,7 @@
       },
       {
         "label": "B",
-        "text": "AWS Artifact Most Voted"
+        "text": "AWS Artifact"
       },
       {
         "label": "C",
@@ -761,7 +761,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Create a prompt template that teaches the LLM to detect attack patterns. Most Voted"
+        "text": "Create a prompt template that teaches the LLM to detect attack patterns."
       },
       {
         "label": "B",
@@ -800,7 +800,7 @@
       },
       {
         "label": "D",
-        "text": "Building and training a generative AI model from scratch by using specific data that a customer owns. Most Voted"
+        "text": "Building and training a generative AI model from scratch by using specific data that a customer owns."
       }
     ],
     "answer": "D",
@@ -815,7 +815,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Object detection Most Voted"
+        "text": "Object detection"
       },
       {
         "label": "B",
@@ -842,7 +842,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "On-Demand Most Voted"
+        "text": "On-Demand"
       },
       {
         "label": "B",
@@ -873,7 +873,7 @@
       },
       {
         "label": "B",
-        "text": "Amazon SageMaker JumpStart Most Voted"
+        "text": "Amazon SageMaker JumpStart"
       },
       {
         "label": "C",
@@ -896,7 +896,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Design clear and specific prompts. Configure AWS Identity and Access Management (IAM) roles and policies by using least privilege access. Most Voted"
+        "text": "Design clear and specific prompts. Configure AWS Identity and Access Management (IAM) roles and policies by using least privilege access."
       },
       {
         "label": "B",
@@ -923,7 +923,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Generative pre-trained transformers (GPT) Most Voted"
+        "text": "Generative pre-trained transformers (GPT)"
       },
       {
         "label": "B",
@@ -954,7 +954,7 @@
       },
       {
         "label": "B",
-        "text": "Inference Most Voted"
+        "text": "Inference"
       },
       {
         "label": "C",
@@ -977,7 +977,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Data augmentation for imbalanced classes Most Voted"
+        "text": "Data augmentation for imbalanced classes"
       },
       {
         "label": "B",
@@ -1012,7 +1012,7 @@
       },
       {
         "label": "C",
-        "text": "Create an Amazon Bedrock knowledge base. Most Voted"
+        "text": "Create an Amazon Bedrock knowledge base."
       },
       {
         "label": "D",
@@ -1035,7 +1035,7 @@
       },
       {
         "label": "B",
-        "text": "Generate simple metrics, reports, and examples by using Amazon SageMaker Clarify. Most Voted"
+        "text": "Generate simple metrics, reports, and examples by using Amazon SageMaker Clarify."
       },
       {
         "label": "C",
@@ -1062,11 +1062,11 @@
       },
       {
         "label": "B",
-        "text": "Threat detection Most Voted"
+        "text": "Threat detection"
       },
       {
         "label": "C",
-        "text": "Data protection Most Voted"
+        "text": "Data protection"
       },
       {
         "label": "D",
@@ -1093,7 +1093,7 @@
       },
       {
         "label": "B",
-        "text": "Increase the epochs. Most Voted"
+        "text": "Increase the epochs."
       },
       {
         "label": "C",
@@ -1120,7 +1120,7 @@
       },
       {
         "label": "B",
-        "text": "Average call duration Most Voted"
+        "text": "Average call duration"
       },
       {
         "label": "C",
@@ -1155,7 +1155,7 @@
       },
       {
         "label": "D",
-        "text": "Identifies potential bias during data preparation Most Voted"
+        "text": "Identifies potential bias during data preparation"
       }
     ],
     "answer": "D",
@@ -1178,7 +1178,7 @@
       },
       {
         "label": "C",
-        "text": "Increase the volume of data that is used in training. Most Voted"
+        "text": "Increase the volume of data that is used in training."
       },
       {
         "label": "D",
@@ -1201,7 +1201,7 @@
       },
       {
         "label": "B",
-        "text": "Amazon Comprehend Most Voted"
+        "text": "Amazon Comprehend"
       },
       {
         "label": "C",
@@ -1209,7 +1209,7 @@
       },
       {
         "label": "D",
-        "text": "Amazon Bedrock Most Voted"
+        "text": "Amazon Bedrock"
       },
       {
         "label": "E",
@@ -1240,7 +1240,7 @@
       },
       {
         "label": "D",
-        "text": "Upload PDF documents to an Amazon Bedrock knowledge base. Use the knowledge base to provide context when users submit prompts to Amazon Bedrock. Most Voted"
+        "text": "Upload PDF documents to an Amazon Bedrock knowledge base. Use the knowledge base to provide context when users submit prompts to Amazon Bedrock."
       }
     ],
     "answer": "D",
@@ -1267,7 +1267,7 @@
       },
       {
         "label": "D",
-        "text": "Benchmark datasets Most Voted"
+        "text": "Benchmark datasets"
       }
     ],
     "answer": "D",
@@ -1290,7 +1290,7 @@
       },
       {
         "label": "C",
-        "text": "Create effective prompts that provide clear instructions and context to guide the model's generation. Most Voted"
+        "text": "Create effective prompts that provide clear instructions and context to guide the model's generation."
       },
       {
         "label": "D",
@@ -1309,7 +1309,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Detect imbalances or disparities in the data. Most Voted"
+        "text": "Detect imbalances or disparities in the data."
       },
       {
         "label": "B",
@@ -1317,7 +1317,7 @@
       },
       {
         "label": "C",
-        "text": "Evaluate the model's behavior so that the company can provide transparency to stakeholders. Most Voted"
+        "text": "Evaluate the model's behavior so that the company can provide transparency to stakeholders."
       },
       {
         "label": "D",
@@ -1340,7 +1340,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Purchase Provisioned Throughput for the custom model. Most Voted"
+        "text": "Purchase Provisioned Throughput for the custom model."
       },
       {
         "label": "B",
@@ -1371,7 +1371,7 @@
       },
       {
         "label": "B",
-        "text": "Evaluate the models by using a human workforce and custom prompt datasets. Most Voted"
+        "text": "Evaluate the models by using a human workforce and custom prompt datasets."
       },
       {
         "label": "C",
@@ -1402,7 +1402,7 @@
       },
       {
         "label": "C",
-        "text": "Plagiarism Most Voted"
+        "text": "Plagiarism"
       },
       {
         "label": "D",
@@ -1433,7 +1433,7 @@
       },
       {
         "label": "D",
-        "text": "Amazon EC2 Trn series Most Voted"
+        "text": "Amazon EC2 Trn series"
       }
     ],
     "answer": "D",
@@ -1456,7 +1456,7 @@
       },
       {
         "label": "C",
-        "text": "Guardrails for Amazon Bedrock Most Voted"
+        "text": "Guardrails for Amazon Bedrock"
       },
       {
         "label": "D",
@@ -1475,7 +1475,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Generative adversarial network (GAN) Most Voted"
+        "text": "Generative adversarial network (GAN)"
       },
       {
         "label": "B",
@@ -1514,7 +1514,7 @@
       },
       {
         "label": "D",
-        "text": "Import the data into Amazon SageMaker Canvas. Build ML models and demand forecast predictions by selecting the values in the data from SageMaker Canvas. Most Voted"
+        "text": "Import the data into Amazon SageMaker Canvas. Build ML models and demand forecast predictions by selecting the values in the data from SageMaker Canvas."
       }
     ],
     "answer": "D",
@@ -1533,7 +1533,7 @@
       },
       {
         "label": "B",
-        "text": "Sampling bias Most Voted"
+        "text": "Sampling bias"
       },
       {
         "label": "C",
@@ -1560,7 +1560,7 @@
       },
       {
         "label": "B",
-        "text": "Reinforcement learning with rewards for positive customer feedback Most Voted"
+        "text": "Reinforcement learning with rewards for positive customer feedback"
       },
       {
         "label": "C",
@@ -1583,7 +1583,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Confusion matrix Most Voted"
+        "text": "Confusion matrix"
       },
       {
         "label": "B",
@@ -1610,7 +1610,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Implement moderation APIs. Most Voted"
+        "text": "Implement moderation APIs."
       },
       {
         "label": "B",
@@ -1641,7 +1641,7 @@
       },
       {
         "label": "B",
-        "text": "Enable invocation logging in Amazon Bedrock. Most Voted"
+        "text": "Enable invocation logging in Amazon Bedrock."
       },
       {
         "label": "C",
@@ -1664,7 +1664,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Batch transform Most Voted"
+        "text": "Batch transform"
       },
       {
         "label": "B",
@@ -1691,7 +1691,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Embeddings Most Voted"
+        "text": "Embeddings"
       },
       {
         "label": "B",
@@ -1722,7 +1722,7 @@
       },
       {
         "label": "B",
-        "text": "Use domain adaptation fine-tuning to adapt the FM to complex scientific terms. Most Voted"
+        "text": "Use domain adaptation fine-tuning to adapt the FM to complex scientific terms."
       },
       {
         "label": "C",
@@ -1745,7 +1745,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Decrease the temperature value. Most Voted"
+        "text": "Decrease the temperature value."
       },
       {
         "label": "B",
@@ -1772,7 +1772,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Create an Amazon Bedrock custom service role for each team that has access to only the team's customer data. Most Voted"
+        "text": "Create an Amazon Bedrock custom service role for each team that has access to only the team's customer data."
       },
       {
         "label": "B",
@@ -1807,7 +1807,7 @@
       },
       {
         "label": "C",
-        "text": "Use Guardrails for Amazon Bedrock to filter content. Set up Amazon CloudWatch alarms for notification of policy violations. Most Voted"
+        "text": "Use Guardrails for Amazon Bedrock to filter content. Set up Amazon CloudWatch alarms for notification of policy violations."
       },
       {
         "label": "D",
@@ -1826,7 +1826,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Amazon Textract Most Voted"
+        "text": "Amazon Textract"
       },
       {
         "label": "B",
@@ -1857,7 +1857,7 @@
       },
       {
         "label": "B",
-        "text": "Add a role description to the prompt context that instructs the model of the age range that the response should target. Most Voted"
+        "text": "Add a role description to the prompt context that instructs the model of the age range that the response should target."
       },
       {
         "label": "C",
@@ -1884,7 +1884,7 @@
       },
       {
         "label": "B",
-        "text": "Measure the model's accuracy against a predefined benchmark dataset. Most Voted"
+        "text": "Measure the model's accuracy against a predefined benchmark dataset."
       },
       {
         "label": "C",
@@ -1907,7 +1907,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Include fairness metrics for model evaluation. Most Voted"
+        "text": "Include fairness metrics for model evaluation."
       },
       {
         "label": "B",
@@ -1915,7 +1915,7 @@
       },
       {
         "label": "C",
-        "text": "Modify the training data to mitigate bias. Most Voted"
+        "text": "Modify the training data to mitigate bias."
       },
       {
         "label": "D",
@@ -1946,7 +1946,7 @@
       },
       {
         "label": "C",
-        "text": "Exploratory data analysis Most Voted"
+        "text": "Exploratory data analysis"
       },
       {
         "label": "D",
@@ -1977,7 +1977,7 @@
       },
       {
         "label": "D",
-        "text": "BERT-based models Most Voted"
+        "text": "BERT-based models"
       }
     ],
     "answer": "D",
@@ -2000,7 +2000,7 @@
       },
       {
         "label": "C",
-        "text": "Amazon Q in Amazon QuickSight Most Voted"
+        "text": "Amazon Q in Amazon QuickSight"
       },
       {
         "label": "D",
@@ -2027,7 +2027,7 @@
       },
       {
         "label": "C",
-        "text": "Pairs of user messages and correct user intents Most Voted"
+        "text": "Pairs of user messages and correct user intents"
       },
       {
         "label": "D",
@@ -2050,7 +2050,7 @@
       },
       {
         "label": "B",
-        "text": "Decrease the number of tokens in the prompt. Most Voted"
+        "text": "Decrease the number of tokens in the prompt."
       },
       {
         "label": "C",
@@ -2077,7 +2077,7 @@
       },
       {
         "label": "B",
-        "text": "Hallucination Most Voted"
+        "text": "Hallucination"
       },
       {
         "label": "C",
@@ -2100,7 +2100,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Delete the custom model. Remove the confidential data from the training dataset. Retrain the custom model. Most Voted"
+        "text": "Delete the custom model. Remove the confidential data from the training dataset. Retrain the custom model."
       },
       {
         "label": "B",
@@ -2127,7 +2127,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Bilingual Evaluation Understudy (BLEU) Most Voted"
+        "text": "Bilingual Evaluation Understudy (BLEU)"
       },
       {
         "label": "B",
@@ -2158,7 +2158,7 @@
       },
       {
         "label": "B",
-        "text": "Automation of repetitive tasks and orchestration of complex workflows Most Voted"
+        "text": "Automation of repetitive tasks and orchestration of complex workflows"
       },
       {
         "label": "C",
@@ -2185,7 +2185,7 @@
       },
       {
         "label": "B",
-        "text": "Improves model performance over time Most Voted"
+        "text": "Improves model performance over time"
       },
       {
         "label": "C",
@@ -2208,7 +2208,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Tokens are the basic units of input and output that a generative AI model operates on, representing words, subwords, or other linguistic units. Most Voted"
+        "text": "Tokens are the basic units of input and output that a generative AI model operates on, representing words, subwords, or other linguistic units."
       },
       {
         "label": "B",
@@ -2235,7 +2235,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Number of tokens consumed Most Voted"
+        "text": "Number of tokens consumed"
       },
       {
         "label": "B",
@@ -2270,7 +2270,7 @@
       },
       {
         "label": "C",
-        "text": "Configure SageMaker to use a VPC with an S3 endpoint. Most Voted"
+        "text": "Configure SageMaker to use a VPC with an S3 endpoint."
       },
       {
         "label": "D",
@@ -2289,7 +2289,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Amazon S3 Most Voted"
+        "text": "Amazon S3"
       },
       {
         "label": "B",
@@ -2328,7 +2328,7 @@
       },
       {
         "label": "D",
-        "text": "Extracting the prompt template Most Voted"
+        "text": "Extracting the prompt template"
       }
     ],
     "answer": "D",
@@ -2351,7 +2351,7 @@
       },
       {
         "label": "C",
-        "text": "Securing the company's data in transit and at rest Most Voted"
+        "text": "Securing the company's data in transit and at rest"
       },
       {
         "label": "D",
@@ -2374,7 +2374,7 @@
       },
       {
         "label": "B",
-        "text": "Automatic model evaluation Most Voted"
+        "text": "Automatic model evaluation"
       },
       {
         "label": "C",
@@ -2409,7 +2409,7 @@
       },
       {
         "label": "D",
-        "text": "Jailbreak Most Voted"
+        "text": "Jailbreak"
       }
     ],
     "answer": "D",
@@ -2428,7 +2428,7 @@
       },
       {
         "label": "B",
-        "text": "Run SageMaker training and Inference by using network Isolation. Most Voted"
+        "text": "Run SageMaker training and Inference by using network Isolation."
       },
       {
         "label": "C",
@@ -2459,7 +2459,7 @@
       },
       {
         "label": "C",
-        "text": "Create Amazon SageMaker Model Cards with intended uses and training and inference details. Most Voted"
+        "text": "Create Amazon SageMaker Model Cards with intended uses and training and inference details."
       },
       {
         "label": "D",
@@ -2482,7 +2482,7 @@
       },
       {
         "label": "B",
-        "text": "Install code recommendation software in the company's developer tools. Most Voted"
+        "text": "Install code recommendation software in the company's developer tools."
       },
       {
         "label": "C",
@@ -2513,7 +2513,7 @@
       },
       {
         "label": "C",
-        "text": "Time series data Most Voted"
+        "text": "Time series data"
       },
       {
         "label": "D",
@@ -2544,7 +2544,7 @@
       },
       {
         "label": "D",
-        "text": "Measure class imbalance on the training dataset. Adapt the training process accordingly. Most Voted"
+        "text": "Measure class imbalance on the training dataset. Adapt the training process accordingly."
       }
     ],
     "answer": "D",
@@ -2559,7 +2559,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Adversarial prompting Most Voted"
+        "text": "Adversarial prompting"
       },
       {
         "label": "B",
@@ -2594,7 +2594,7 @@
       },
       {
         "label": "C",
-        "text": "F1 score Most Voted"
+        "text": "F1 score"
       },
       {
         "label": "D",
@@ -2621,7 +2621,7 @@
       },
       {
         "label": "C",
-        "text": "Increase the classifier-free guidance (CFG) scale. Most Voted"
+        "text": "Increase the classifier-free guidance (CFG) scale."
       },
       {
         "label": "D",
@@ -2648,7 +2648,7 @@
       },
       {
         "label": "C",
-        "text": "Implement Retrieval Augmented Generation (RAG) for in-context responses. Most Voted"
+        "text": "Implement Retrieval Augmented Generation (RAG) for in-context responses."
       },
       {
         "label": "D",
@@ -2667,7 +2667,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Amazon Q Developer Most Voted"
+        "text": "Amazon Q Developer"
       },
       {
         "label": "B",
@@ -2694,7 +2694,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Fairness Most Voted"
+        "text": "Fairness"
       },
       {
         "label": "B",
@@ -2721,7 +2721,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Amazon SageMaker Clarify Most Voted"
+        "text": "Amazon SageMaker Clarify"
       },
       {
         "label": "B",
@@ -2756,7 +2756,7 @@
       },
       {
         "label": "C",
-        "text": "BERTScore Most Voted"
+        "text": "BERTScore"
       },
       {
         "label": "D",
@@ -2775,7 +2775,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "K-nearest neighbors (k-NN) Most Voted"
+        "text": "K-nearest neighbors (k-NN)"
       },
       {
         "label": "B",
@@ -2802,7 +2802,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "AWS Key Management Service (AWS KMS) Most Voted"
+        "text": "AWS Key Management Service (AWS KMS)"
       },
       {
         "label": "B",
@@ -2833,7 +2833,7 @@
       },
       {
         "label": "B",
-        "text": "Text generation Most Voted"
+        "text": "Text generation"
       },
       {
         "label": "C",
@@ -2864,7 +2864,7 @@
       },
       {
         "label": "C",
-        "text": "Recall-Oriented Understudy for Gisting Evaluation (ROUGE) score Most Voted"
+        "text": "Recall-Oriented Understudy for Gisting Evaluation (ROUGE) score"
       },
       {
         "label": "D",
@@ -2887,7 +2887,7 @@
       },
       {
         "label": "B",
-        "text": "Use negative prompts. Most Voted"
+        "text": "Use negative prompts."
       },
       {
         "label": "C",
@@ -2914,7 +2914,7 @@
       },
       {
         "label": "B",
-        "text": "Create prompts for each product category that highlight the key features. Include the desired output format and length for each prompt response. Most Voted"
+        "text": "Create prompts for each product category that highlight the key features. Include the desired output format and length for each prompt response."
       },
       {
         "label": "C",
@@ -2941,7 +2941,7 @@
       },
       {
         "label": "B",
-        "text": "Increase the regularization parameter to decrease model complexity. Most Voted"
+        "text": "Increase the regularization parameter to decrease model complexity."
       },
       {
         "label": "C",
@@ -2968,7 +2968,7 @@
       },
       {
         "label": "B",
-        "text": "Amazon Aurora PostgreSQL Most Voted"
+        "text": "Amazon Aurora PostgreSQL"
       },
       {
         "label": "C",
@@ -2991,7 +2991,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Model complexity Most Voted"
+        "text": "Model complexity"
       },
       {
         "label": "B",
@@ -3022,7 +3022,7 @@
       },
       {
         "label": "B",
-        "text": "Create medication review summaries by using Amazon Bedrock large language models (LLMs). Most Voted"
+        "text": "Create medication review summaries by using Amazon Bedrock large language models (LLMs)."
       },
       {
         "label": "C",
@@ -3045,7 +3045,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Logistic regression model Most Voted"
+        "text": "Logistic regression model"
       },
       {
         "label": "B",
@@ -3080,7 +3080,7 @@
       },
       {
         "label": "C",
-        "text": "Assess the model's alignment with specific use cases. Most Voted"
+        "text": "Assess the model's alignment with specific use cases."
       },
       {
         "label": "D",
@@ -3099,7 +3099,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Supervised learning Most Voted"
+        "text": "Supervised learning"
       },
       {
         "label": "B",
@@ -3138,7 +3138,7 @@
       },
       {
         "label": "D",
-        "text": "Business goal identification Most Voted"
+        "text": "Business goal identification"
       }
     ],
     "answer": "D",
@@ -3153,7 +3153,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Use Amazon SageMaker and iterate with newer data. Most Voted"
+        "text": "Use Amazon SageMaker and iterate with newer data."
       },
       {
         "label": "B",
@@ -3192,7 +3192,7 @@
       },
       {
         "label": "D",
-        "text": "Deploy the model by using an Amazon SageMaker endpoint. Most Voted"
+        "text": "Deploy the model by using an Amazon SageMaker endpoint."
       }
     ],
     "answer": "D",
@@ -3211,7 +3211,7 @@
       },
       {
         "label": "B",
-        "text": "Use Agents for Amazon Bedrock with Amazon Bedrock knowledge bases to build the application. Most Voted"
+        "text": "Use Agents for Amazon Bedrock with Amazon Bedrock knowledge bases to build the application."
       },
       {
         "label": "C",
@@ -3242,7 +3242,7 @@
       },
       {
         "label": "C",
-        "text": "Computer vision Most Voted"
+        "text": "Computer vision"
       },
       {
         "label": "D",
@@ -3265,7 +3265,7 @@
       },
       {
         "label": "B",
-        "text": "Amazon SageMaker Most Voted"
+        "text": "Amazon SageMaker"
       },
       {
         "label": "C",
@@ -3288,7 +3288,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Human-in-the-loop Most Voted"
+        "text": "Human-in-the-loop"
       },
       {
         "label": "B",
@@ -3315,7 +3315,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Include more diverse training data. Fine-tune the model again by using the new data. Most Voted"
+        "text": "Include more diverse training data. Fine-tune the model again by using the new data."
       },
       {
         "label": "B",
@@ -3342,7 +3342,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "AWS CloudTrail Most Voted"
+        "text": "AWS CloudTrail"
       },
       {
         "label": "B",
@@ -3354,7 +3354,7 @@
       },
       {
         "label": "D",
-        "text": "Amazon S3 Intelligent-Tiering Most Voted"
+        "text": "Amazon S3 Intelligent-Tiering"
       },
       {
         "label": "E",
@@ -3373,7 +3373,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Amazon Personalize Most Voted"
+        "text": "Amazon Personalize"
       },
       {
         "label": "B",
@@ -3400,7 +3400,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Data residency Most Voted"
+        "text": "Data residency"
       },
       {
         "label": "B",
@@ -3427,7 +3427,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Amazon CloudWatch Most Voted"
+        "text": "Amazon CloudWatch"
       },
       {
         "label": "B",
@@ -3454,7 +3454,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Chain-of-thought prompting Most Voted"
+        "text": "Chain-of-thought prompting"
       },
       {
         "label": "B",
@@ -3485,7 +3485,7 @@
       },
       {
         "label": "B",
-        "text": "Amazon Bedrock Most Voted"
+        "text": "Amazon Bedrock"
       },
       {
         "label": "C",
@@ -3508,7 +3508,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Use a deep learning neural network to perform speech recognition. Most Voted"
+        "text": "Use a deep learning neural network to perform speech recognition."
       },
       {
         "label": "B",
@@ -3547,7 +3547,7 @@
       },
       {
         "label": "D",
-        "text": "Chain-of-thought prompting Most Voted"
+        "text": "Chain-of-thought prompting"
       }
     ],
     "answer": "D",
@@ -3566,7 +3566,7 @@
       },
       {
         "label": "B",
-        "text": "Continuous pre-training Most Voted"
+        "text": "Continuous pre-training"
       },
       {
         "label": "C",
@@ -3601,7 +3601,7 @@
       },
       {
         "label": "D",
-        "text": "Developing policies and guidelines for data, transparency, responsible AI, and compliance Most Voted"
+        "text": "Developing policies and guidelines for data, transparency, responsible AI, and compliance"
       }
     ],
     "answer": "D",
@@ -3624,7 +3624,7 @@
       },
       {
         "label": "C",
-        "text": "Cost for each customer conversation Most Voted"
+        "text": "Cost for each customer conversation"
       },
       {
         "label": "D",
@@ -3647,7 +3647,7 @@
       },
       {
         "label": "B",
-        "text": "K-means Most Voted"
+        "text": "K-means"
       },
       {
         "label": "C",
@@ -3678,7 +3678,7 @@
       },
       {
         "label": "C",
-        "text": "Decrease the temperature inference parameter for the model. Most Voted"
+        "text": "Decrease the temperature inference parameter for the model."
       },
       {
         "label": "D",
@@ -3701,7 +3701,7 @@
       },
       {
         "label": "B",
-        "text": "Add messages to the model prompt. Most Voted"
+        "text": "Add messages to the model prompt."
       },
       {
         "label": "C",
@@ -3732,7 +3732,7 @@
       },
       {
         "label": "C",
-        "text": "Amazon Bedrock Most Voted"
+        "text": "Amazon Bedrock"
       },
       {
         "label": "D",
@@ -3751,7 +3751,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Configure Amazon Macie to detect sensitive information in the documents that are uploaded to Amazon S3. Most Voted"
+        "text": "Configure Amazon Macie to detect sensitive information in the documents that are uploaded to Amazon S3."
       },
       {
         "label": "B",
@@ -3782,7 +3782,7 @@
       },
       {
         "label": "B",
-        "text": "Standardizing information about a model’s purpose, performance, and limitations. Most Voted"
+        "text": "Standardizing information about a model’s purpose, performance, and limitations."
       },
       {
         "label": "C",
@@ -3805,7 +3805,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Model precision and recall Most Voted"
+        "text": "Model precision and recall"
       },
       {
         "label": "B",
@@ -3844,7 +3844,7 @@
       },
       {
         "label": "D",
-        "text": "Use Retrieval Augmented Generation (RAG) with prompt engineering techniques. Most Voted"
+        "text": "Use Retrieval Augmented Generation (RAG) with prompt engineering techniques."
       }
     ],
     "answer": "D",
@@ -3859,7 +3859,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Fairness Most Voted"
+        "text": "Fairness"
       },
       {
         "label": "B",
@@ -3886,11 +3886,11 @@
     "choices": [
       {
         "label": "A",
-        "text": "AWS Audit Manager Most Voted"
+        "text": "AWS Audit Manager"
       },
       {
         "label": "B",
-        "text": "AWS Config Most Voted"
+        "text": "AWS Config"
       },
       {
         "label": "C",
@@ -3929,7 +3929,7 @@
       },
       {
         "label": "D",
-        "text": "Use prompt engineering. Most Voted"
+        "text": "Use prompt engineering."
       }
     ],
     "answer": "D",
@@ -3948,7 +3948,7 @@
       },
       {
         "label": "B",
-        "text": "Use Amazon Comprehend toxicity detection. Most Voted"
+        "text": "Use Amazon Comprehend toxicity detection."
       },
       {
         "label": "C",
@@ -3983,7 +3983,7 @@
       },
       {
         "label": "D",
-        "text": "Amazon SageMaker Model Monitor Most Voted"
+        "text": "Amazon SageMaker Model Monitor"
       }
     ],
     "answer": "D",
@@ -3998,7 +3998,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Amazon SageMaker Model Cards Most Voted"
+        "text": "Amazon SageMaker Model Cards"
       },
       {
         "label": "B",
@@ -4025,7 +4025,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Amazon Translate Most Voted"
+        "text": "Amazon Translate"
       },
       {
         "label": "B",
@@ -4052,7 +4052,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Amazon SageMaker Model Cards Most Voted"
+        "text": "Amazon SageMaker Model Cards"
       },
       {
         "label": "B",
@@ -4079,7 +4079,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Summarizing customer complaints Most Voted"
+        "text": "Summarizing customer complaints"
       },
       {
         "label": "B",
@@ -4145,7 +4145,7 @@
       },
       {
         "label": "D",
-        "text": "A numerical method for data representation in a reduced dimensionality space Most Voted"
+        "text": "A numerical method for data representation in a reduced dimensionality space"
       }
     ],
     "answer": "D",
@@ -4172,7 +4172,7 @@
       },
       {
         "label": "D",
-        "text": "The input tokens exceed the model’s context size. Most Voted"
+        "text": "The input tokens exceed the model’s context size."
       }
     ],
     "answer": "D",
@@ -4191,7 +4191,7 @@
       },
       {
         "label": "B",
-        "text": "Develop a Retrieval Augmented Generation (RAG) agent by using Amazon Bedrock. Most Voted"
+        "text": "Develop a Retrieval Augmented Generation (RAG) agent by using Amazon Bedrock."
       },
       {
         "label": "C",
@@ -4222,7 +4222,7 @@
       },
       {
         "label": "C",
-        "text": "To break text into smaller units for processing Most Voted"
+        "text": "To break text into smaller units for processing"
       },
       {
         "label": "D",
@@ -4249,7 +4249,7 @@
       },
       {
         "label": "C",
-        "text": "Transformer-based language models use self-attention mechanisms to capture contextual relationships. Most Voted"
+        "text": "Transformer-based language models use self-attention mechanisms to capture contextual relationships."
       },
       {
         "label": "D",
@@ -4280,7 +4280,7 @@
       },
       {
         "label": "D",
-        "text": "Local algorithm accountability laws Most Voted"
+        "text": "Local algorithm accountability laws"
       }
     ],
     "answer": "D",
@@ -4295,7 +4295,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Hate Most Voted"
+        "text": "Hate"
       },
       {
         "label": "B",
@@ -4303,7 +4303,7 @@
       },
       {
         "label": "C",
-        "text": "Violence Most Voted"
+        "text": "Violence"
       },
       {
         "label": "D",
@@ -4330,7 +4330,7 @@
       },
       {
         "label": "B",
-        "text": "Prompt engineering could expose the model to vulnerabilities such as prompt injection attacks. Most Voted"
+        "text": "Prompt engineering could expose the model to vulnerabilities such as prompt injection attacks."
       },
       {
         "label": "C",
@@ -4353,7 +4353,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Generation of content embeddings Most Voted"
+        "text": "Generation of content embeddings"
       },
       {
         "label": "B",
@@ -4388,7 +4388,7 @@
       },
       {
         "label": "B",
-        "text": "Prompt chaining Most Voted"
+        "text": "Prompt chaining"
       },
       {
         "label": "C",
@@ -4419,7 +4419,7 @@
       },
       {
         "label": "C",
-        "text": "Retrieval Augmented Generation (RAG) Most Voted"
+        "text": "Retrieval Augmented Generation (RAG)"
       },
       {
         "label": "D",
@@ -4446,7 +4446,7 @@
       },
       {
         "label": "C",
-        "text": "Track the model changes by using Amazon SageMaker Model Cards. Most Voted"
+        "text": "Track the model changes by using Amazon SageMaker Model Cards."
       },
       {
         "label": "D",
@@ -4477,7 +4477,7 @@
       },
       {
         "label": "D",
-        "text": "Amazon SageMaker Model Monitor Most Voted"
+        "text": "Amazon SageMaker Model Monitor"
       }
     ],
     "answer": "D",
@@ -4500,7 +4500,7 @@
       },
       {
         "label": "C",
-        "text": "To improve the contextual relevancy of results retrieved from the vector index Most Voted"
+        "text": "To improve the contextual relevancy of results retrieved from the vector index"
       },
       {
         "label": "D",
@@ -4527,7 +4527,7 @@
       },
       {
         "label": "C",
-        "text": "Use Amazon Bedrock with On-Demand Throughput. Most Voted"
+        "text": "Use Amazon Bedrock with On-Demand Throughput."
       },
       {
         "label": "D",
@@ -4550,7 +4550,7 @@
       },
       {
         "label": "B",
-        "text": "Denied topics Most Voted"
+        "text": "Denied topics"
       },
       {
         "label": "C",
@@ -4581,7 +4581,7 @@
       },
       {
         "label": "C",
-        "text": "Precision Most Voted"
+        "text": "Precision"
       },
       {
         "label": "D",
@@ -4604,7 +4604,7 @@
       },
       {
         "label": "B",
-        "text": "Including referenced product manual links in the response Most Voted"
+        "text": "Including referenced product manual links in the response"
       },
       {
         "label": "C",
@@ -4627,7 +4627,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Explainability Most Voted"
+        "text": "Explainability"
       },
       {
         "label": "B",
@@ -4654,7 +4654,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "RAG can use external knowledge sources to generate more accurate and informative responses. Most Voted"
+        "text": "RAG can use external knowledge sources to generate more accurate and informative responses."
       },
       {
         "label": "B",
@@ -4712,7 +4712,7 @@
       },
       {
         "label": "B",
-        "text": "Fine-tuning Most Voted"
+        "text": "Fine-tuning"
       },
       {
         "label": "C",
@@ -4735,7 +4735,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Modify the advanced prompts for the agent to include the examples. Most Voted"
+        "text": "Modify the advanced prompts for the agent to include the examples."
       },
       {
         "label": "B",
@@ -4770,7 +4770,7 @@
       },
       {
         "label": "C",
-        "text": "IaC streamlines the deployment of scalable and consistent ML workloads in cloud environments. Most Voted"
+        "text": "IaC streamlines the deployment of scalable and consistent ML workloads in cloud environments."
       },
       {
         "label": "D",
@@ -4797,7 +4797,7 @@
       },
       {
         "label": "C",
-        "text": "Create pairs of questions and answers that specifically address topics related to the company's industry domain. Most Voted"
+        "text": "Create pairs of questions and answers that specifically address topics related to the company's industry domain."
       },
       {
         "label": "D",
@@ -4824,7 +4824,7 @@
       },
       {
         "label": "C",
-        "text": "Federated learning Most Voted"
+        "text": "Federated learning"
       },
       {
         "label": "D",
@@ -4847,7 +4847,7 @@
       },
       {
         "label": "B",
-        "text": "Adaptability Most Voted"
+        "text": "Adaptability"
       },
       {
         "label": "C",
@@ -4878,7 +4878,7 @@
       },
       {
         "label": "C",
-        "text": "Binary classification Most Voted"
+        "text": "Binary classification"
       },
       {
         "label": "D",
@@ -4909,7 +4909,7 @@
       },
       {
         "label": "D",
-        "text": "AWS HealthScribe Most Voted"
+        "text": "AWS HealthScribe"
       }
     ],
     "answer": "D",
@@ -4982,11 +4982,11 @@
       },
       {
         "label": "B",
-        "text": "Use the Amazon Bedrock API. Most Voted"
+        "text": "Use the Amazon Bedrock API."
       },
       {
         "label": "C",
-        "text": "Use AWS PrivateLink and a VPC. Most Voted"
+        "text": "Use AWS PrivateLink and a VPC."
       },
       {
         "label": "D",
@@ -5036,7 +5036,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Guardrails for Amazon Bedrock Most Voted"
+        "text": "Guardrails for Amazon Bedrock"
       },
       {
         "label": "B",
@@ -5067,7 +5067,7 @@
       },
       {
         "label": "B",
-        "text": "Bilingual Evaluation Understudy (BLEU) score Most Voted"
+        "text": "Bilingual Evaluation Understudy (BLEU) score"
       },
       {
         "label": "C",
@@ -5102,7 +5102,7 @@
       },
       {
         "label": "D",
-        "text": "Fine-tuning improves the performance of the FM on a specific task by further training the FM on new labeled data. Most Voted"
+        "text": "Fine-tuning improves the performance of the FM on a specific task by further training the FM on new labeled data."
       }
     ],
     "answer": "D",
@@ -5129,7 +5129,7 @@
       },
       {
         "label": "D",
-        "text": "Create an Amazon Bedrock fine-tuning job. Most Voted"
+        "text": "Create an Amazon Bedrock fine-tuning job."
       }
     ],
     "answer": "D",
@@ -5148,7 +5148,7 @@
       },
       {
         "label": "B",
-        "text": "Prompt injection Most Voted"
+        "text": "Prompt injection"
       },
       {
         "label": "C",
@@ -5175,7 +5175,7 @@
       },
       {
         "label": "B",
-        "text": "Block interactions related to predefined topics. Most Voted"
+        "text": "Block interactions related to predefined topics."
       },
       {
         "label": "C",
@@ -5202,7 +5202,7 @@
       },
       {
         "label": "B",
-        "text": "Large multi-modal language model Most Voted"
+        "text": "Large multi-modal language model"
       },
       {
         "label": "C",
@@ -5237,7 +5237,7 @@
       },
       {
         "label": "D",
-        "text": "Evaluation Most Voted"
+        "text": "Evaluation"
       }
     ],
     "answer": "D",
@@ -5252,7 +5252,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Embeddings represent data as high-dimensional vectors that capture semantic relationships. Most Voted"
+        "text": "Embeddings represent data as high-dimensional vectors that capture semantic relationships."
       },
       {
         "label": "B",
@@ -5279,7 +5279,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Configure the application to automatically set the temperature parameter to 0 when submitting the prompt to the LLM. Most Voted"
+        "text": "Configure the application to automatically set the temperature parameter to 0 when submitting the prompt to the LLM."
       },
       {
         "label": "B",
@@ -5314,7 +5314,7 @@
       },
       {
         "label": "C",
-        "text": "Inference speed Most Voted"
+        "text": "Inference speed"
       },
       {
         "label": "D",
@@ -5333,7 +5333,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Prompt Most Voted"
+        "text": "Prompt"
       },
       {
         "label": "B",
@@ -5368,7 +5368,7 @@
       },
       {
         "label": "C",
-        "text": "Ensure that the data is balanced and collected from a diverse group. Most Voted"
+        "text": "Ensure that the data is balanced and collected from a diverse group."
       },
       {
         "label": "D",
@@ -5387,7 +5387,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "F1 score Most Voted"
+        "text": "F1 score"
       },
       {
         "label": "B",
@@ -5414,7 +5414,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Accuracy Most Voted"
+        "text": "Accuracy"
       },
       {
         "label": "B",
@@ -5441,7 +5441,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Batch inference Most Voted"
+        "text": "Batch inference"
       },
       {
         "label": "B",
@@ -5468,7 +5468,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Amazon SageMaker Model Monitor Most Voted"
+        "text": "Amazon SageMaker Model Monitor"
       },
       {
         "label": "B",
@@ -5495,7 +5495,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Use AWS Identity and Access Management (IAM) policies to restrict model access. Most Voted"
+        "text": "Use AWS Identity and Access Management (IAM) policies to restrict model access."
       },
       {
         "label": "B",
@@ -5522,7 +5522,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Supervised learning Most Voted"
+        "text": "Supervised learning"
       },
       {
         "label": "B",
@@ -5553,7 +5553,7 @@
       },
       {
         "label": "B",
-        "text": "Top K Most Voted"
+        "text": "Top K"
       },
       {
         "label": "C",
@@ -5584,7 +5584,7 @@
       },
       {
         "label": "C",
-        "text": "Text embeddings model Most Voted"
+        "text": "Text embeddings model"
       },
       {
         "label": "D",
@@ -5615,7 +5615,7 @@
       },
       {
         "label": "D",
-        "text": "Few-shot prompting Most Voted"
+        "text": "Few-shot prompting"
       }
     ],
     "answer": "D",
@@ -5630,7 +5630,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Use Amazon Bedrock Guardrails. Most Voted"
+        "text": "Use Amazon Bedrock Guardrails."
       },
       {
         "label": "B",
@@ -5669,7 +5669,7 @@
       },
       {
         "label": "D",
-        "text": "Reasoning and acting (ReAct) prompting Most Voted"
+        "text": "Reasoning and acting (ReAct) prompting"
       }
     ],
     "answer": "D",
@@ -5688,7 +5688,7 @@
       },
       {
         "label": "B",
-        "text": "User inputs and model outputs are not shared with any third-party model providers. Most Voted"
+        "text": "User inputs and model outputs are not shared with any third-party model providers."
       },
       {
         "label": "C",
@@ -5719,7 +5719,7 @@
       },
       {
         "label": "C",
-        "text": "Amazon Transcribe Most Voted"
+        "text": "Amazon Transcribe"
       },
       {
         "label": "D",
@@ -5742,7 +5742,7 @@
       },
       {
         "label": "B",
-        "text": "Clustering Most Voted"
+        "text": "Clustering"
       },
       {
         "label": "C",
@@ -5773,7 +5773,7 @@
       },
       {
         "label": "C",
-        "text": "Configure Amazon SageMaker JumpStart to restrict discoverable FMs. Most Voted"
+        "text": "Configure Amazon SageMaker JumpStart to restrict discoverable FMs."
       },
       {
         "label": "D",
@@ -5796,7 +5796,7 @@
       },
       {
         "label": "B",
-        "text": "Use the Bilingual Evaluation Understudy (BLEU) score to estimate the relative translation quality of the two methods. Most Voted"
+        "text": "Use the Bilingual Evaluation Understudy (BLEU) score to estimate the relative translation quality of the two methods."
       },
       {
         "label": "C",
@@ -5819,7 +5819,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Increase the temperature value. Most Voted"
+        "text": "Increase the temperature value."
       },
       {
         "label": "B",
@@ -5846,7 +5846,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Amazon SageMaker Ground Truth Most Voted"
+        "text": "Amazon SageMaker Ground Truth"
       },
       {
         "label": "B",
@@ -5873,7 +5873,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Fairness Most Voted"
+        "text": "Fairness"
       },
       {
         "label": "B",
@@ -5889,7 +5889,7 @@
       },
       {
         "label": "E",
-        "text": "Transparency Most Voted"
+        "text": "Transparency"
       }
     ],
     "answer": null,
@@ -5912,7 +5912,7 @@
       },
       {
         "label": "C",
-        "text": "F1 score Most Voted"
+        "text": "F1 score"
       },
       {
         "label": "D",
@@ -5931,7 +5931,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Use Amazon Bedrock Knowledge Bases. Most Voted"
+        "text": "Use Amazon Bedrock Knowledge Bases."
       },
       {
         "label": "B",
@@ -5962,7 +5962,7 @@
       },
       {
         "label": "B",
-        "text": "Diversity Most Voted"
+        "text": "Diversity"
       },
       {
         "label": "C",
@@ -5985,7 +5985,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Use Retrieval Augmented Generation (RAG). Most Voted"
+        "text": "Use Retrieval Augmented Generation (RAG)."
       },
       {
         "label": "B",
@@ -6016,7 +6016,7 @@
       },
       {
         "label": "B",
-        "text": "BERTScore Most Voted"
+        "text": "BERTScore"
       },
       {
         "label": "C",
@@ -6043,7 +6043,7 @@
       },
       {
         "label": "B",
-        "text": "Natural language processing (NLP) Most Voted"
+        "text": "Natural language processing (NLP)"
       },
       {
         "label": "C",
@@ -6070,7 +6070,7 @@
       },
       {
         "label": "B",
-        "text": "Configure Amazon Bedrock Guardrails to evaluate user inputs and model responses. Most Voted"
+        "text": "Configure Amazon Bedrock Guardrails to evaluate user inputs and model responses."
       },
       {
         "label": "C",
@@ -6236,7 +6236,7 @@
       },
       {
         "label": "C",
-        "text": "Use AWS PrivateLink to connect the VPC and Amazon Bedrock. Most Voted"
+        "text": "Use AWS PrivateLink to connect the VPC and Amazon Bedrock."
       },
       {
         "label": "D",
@@ -6255,7 +6255,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Use Amazon Transcribe and Amazon Translate to generate subtitles in other languages. Most Voted"
+        "text": "Use Amazon Transcribe and Amazon Translate to generate subtitles in other languages."
       },
       {
         "label": "B",
@@ -6263,7 +6263,7 @@
       },
       {
         "label": "C",
-        "text": "Use Amazon Polly to generate voice-overs in other languages. Most Voted"
+        "text": "Use Amazon Polly to generate voice-overs in other languages."
       },
       {
         "label": "D",
@@ -6294,7 +6294,7 @@
       },
       {
         "label": "C",
-        "text": "Create a Retrieval Augmented Generation (RAG) workflow by using Amazon Bedrock Knowledge Bases. Most Voted"
+        "text": "Create a Retrieval Augmented Generation (RAG) workflow by using Amazon Bedrock Knowledge Bases."
       },
       {
         "label": "D",
@@ -6379,7 +6379,7 @@
       },
       {
         "label": "D",
-        "text": "Use a trained model to predict patient readmission. Most Voted"
+        "text": "Use a trained model to predict patient readmission."
       }
     ],
     "answer": "D",
@@ -6448,7 +6448,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Amazon SageMaker Canvas Most Voted"
+        "text": "Amazon SageMaker Canvas"
       },
       {
         "label": "B",
@@ -6483,7 +6483,7 @@
       },
       {
         "label": "C",
-        "text": "Generation step Most Voted"
+        "text": "Generation step"
       },
       {
         "label": "D",
@@ -6502,7 +6502,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "AWS PrivateLink Most Voted"
+        "text": "AWS PrivateLink"
       },
       {
         "label": "B",
@@ -6529,7 +6529,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Amazon Bedrock Guardrails Most Voted"
+        "text": "Amazon Bedrock Guardrails"
       },
       {
         "label": "B",
@@ -6564,7 +6564,7 @@
       },
       {
         "label": "C",
-        "text": "Amazon Bedrock PartyRock Most Voted"
+        "text": "Amazon Bedrock PartyRock"
       },
       {
         "label": "D",
@@ -6583,7 +6583,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Diverse conversations that use relevant terminology Most Voted"
+        "text": "Diverse conversations that use relevant terminology"
       },
       {
         "label": "B",
@@ -6637,7 +6637,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "SageMaker Canvas Most Voted"
+        "text": "SageMaker Canvas"
       },
       {
         "label": "B",
@@ -6722,7 +6722,7 @@
       },
       {
         "label": "B",
-        "text": "K-means Most Voted"
+        "text": "K-means"
       },
       {
         "label": "C",
@@ -6745,7 +6745,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "Temperature Most Voted"
+        "text": "Temperature"
       },
       {
         "label": "B",
@@ -6811,7 +6811,7 @@
       },
       {
         "label": "D",
-        "text": "Amazon Macie Most Voted"
+        "text": "Amazon Macie"
       }
     ],
     "answer": "B",
@@ -6838,7 +6838,7 @@
       },
       {
         "label": "D",
-        "text": "Amazon OpenSearch Service Most Voted"
+        "text": "Amazon OpenSearch Service"
       }
     ],
     "answer": "D",
@@ -6892,7 +6892,7 @@
       },
       {
         "label": "D",
-        "text": "Set up experiments tracking. Most Voted"
+        "text": "Set up experiments tracking."
       }
     ],
     "answer": "C",
@@ -6938,7 +6938,7 @@
       },
       {
         "label": "B",
-        "text": "Retrain the model. Monitor model drift by using Amazon SageMaker Model Monitor. Most Voted"
+        "text": "Retrain the model. Monitor model drift by using Amazon SageMaker Model Monitor."
       },
       {
         "label": "C",
@@ -7162,7 +7162,7 @@
       },
       {
         "label": "D",
-        "text": "Modality Most Voted"
+        "text": "Modality"
       }
     ],
     "answer": "D",
@@ -7216,7 +7216,7 @@
       },
       {
         "label": "D",
-        "text": "Generating human-like text based on a given prompt Most Voted"
+        "text": "Generating human-like text based on a given prompt"
       }
     ],
     "answer": "A",
@@ -7262,7 +7262,7 @@
       },
       {
         "label": "B",
-        "text": "Use the Amazon Nova Canvas model on Amazon Bedrock to generate intermediate images. Use video editing software to create videos. Most Voted"
+        "text": "Use the Amazon Nova Canvas model on Amazon Bedrock to generate intermediate images. Use video editing software to create videos."
       },
       {
         "label": "C",
@@ -7432,7 +7432,7 @@
       },
       {
         "label": "D",
-        "text": "Autoencoders Most Voted"
+        "text": "Autoencoders"
       }
     ],
     "answer": "D",
@@ -7447,7 +7447,7 @@
     "choices": [
       {
         "label": "A",
-        "text": "The conversion rate of customers who purchase products after AI assistant interactions. Most Voted"
+        "text": "The conversion rate of customers who purchase products after AI assistant interactions."
       },
       {
         "label": "B",
@@ -7478,7 +7478,7 @@
       },
       {
         "label": "B",
-        "text": "Amazon OpenSearch Service Most Voted"
+        "text": "Amazon OpenSearch Service"
       },
       {
         "label": "C",
@@ -7532,7 +7532,7 @@
       },
       {
         "label": "B",
-        "text": "Amazon OpenSearch Service Most Voted"
+        "text": "Amazon OpenSearch Service"
       },
       {
         "label": "C",
@@ -7586,7 +7586,7 @@
       },
       {
         "label": "B",
-        "text": "Amazon SageMaker Model Card Most Voted"
+        "text": "Amazon SageMaker Model Card"
       },
       {
         "label": "C",
@@ -7748,7 +7748,7 @@
       },
       {
         "label": "B",
-        "text": "Nondeterminism Most Voted"
+        "text": "Nondeterminism"
       },
       {
         "label": "C",
@@ -7802,7 +7802,7 @@
       },
       {
         "label": "B",
-        "text": "Batch transform Most Voted"
+        "text": "Batch transform"
       },
       {
         "label": "C",
@@ -7856,7 +7856,7 @@
       },
       {
         "label": "B",
-        "text": "Supervised learning Most Voted"
+        "text": "Supervised learning"
       },
       {
         "label": "C",
@@ -7910,7 +7910,7 @@
       },
       {
         "label": "B",
-        "text": "Create an AWS Lambda function to perform the transformations. Most Voted"
+        "text": "Create an AWS Lambda function to perform the transformations."
       },
       {
         "label": "C",
@@ -7964,7 +7964,7 @@
       },
       {
         "label": "B",
-        "text": "A transformer-based model Most Voted"
+        "text": "A transformer-based model"
       },
       {
         "label": "C",
